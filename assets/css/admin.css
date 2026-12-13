@@ -1,0 +1,226 @@
+/* Admin-specific extra styles */
+
+/* -- Revenue highlight cards -- */
+.revenue-card {
+  background: linear-gradient(135deg, var(--bg-card) 0%, rgba(255,107,0,0.05) 100%);
+  border: 1px solid rgba(255,107,0,0.2);
+}
+
+/* -- Quick action buttons -- */
+.quick-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* -- Notification items -- */
+.notif-item {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: flex-start;
+}
+
+.notif-item:last-child { border-bottom: none; }
+
+.notif-icon {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.notif-icon.expiring { background: rgba(255,193,7,0.15); }
+.notif-icon.expired  { background: rgba(220,53,69,0.15); }
+.notif-icon.payment  { background: rgba(40,167,69,0.15); }
+.notif-icon.member   { background: rgba(23,162,184,0.15); }
+.notif-icon.system   { background: rgba(155,89,182,0.15); }
+
+.notif-content { flex: 1; }
+.notif-content .notif-title { font-weight: 600; font-size: 0.875rem; color: var(--text-primary); }
+.notif-content .notif-msg   { font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px; }
+.notif-content .notif-time  { font-size: 0.72rem; color: var(--text-muted); margin-top: 4px; }
+.notif-item.unread { background: rgba(255,107,0,0.03); border-radius: var(--radius); padding: 14px; margin: 0 -14px; }
+
+/* -- Dashboard activity feed -- */
+.activity-feed { }
+.activity-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+.activity-item:last-child { border-bottom: none; }
+.activity-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+.dot-green  { background: var(--success); }
+.dot-orange { background: var(--accent); }
+.dot-red    { background: var(--danger); }
+.dot-blue   { background: var(--info); }
+
+/* -- Expiry warning strip -- */
+.expiry-strip {
+  background: rgba(255,193,7,0.08);
+  border: 1px solid rgba(255,193,7,0.2);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+  color: var(--warning);
+  display: flex; gap: 10px; align-items: center;
+}
+
+/* -- Member card compact -- */
+.member-card-compact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-secondary);
+  transition: background var(--transition);
+  cursor: pointer;
+}
+.member-card-compact:hover { background: var(--bg-hover); }
+
+/* -- Tabs -- */
+.tab-nav {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+.tab-btn {
+  padding: 10px 18px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.tab-btn:hover { color: var(--text-primary); }
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* -- Print receipt -- */
+.receipt-wrapper {
+  max-width: 400px;
+  margin: 0 auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.receipt-header {
+  background: var(--accent);
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+}
+.receipt-header h2 { font-size: 1.3rem; }
+.receipt-header p  { font-size: 0.8rem; opacity: 0.85; }
+.receipt-body { padding: 20px 24px; }
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.875rem;
+}
+.receipt-row:last-child { border-bottom: none; }
+.receipt-row .r-label { color: var(--text-secondary); }
+.receipt-row .r-value { color: var(--text-primary); font-weight: 600; }
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  margin-top: 8px;
+  border-top: 2px solid var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.receipt-footer {
+  background: var(--bg-secondary);
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* -- QR code display -- */
+.qr-display {
+  background: #fff;
+  padding: 16px;
+  border-radius: var(--radius);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* -- Scanner box -- */
+#reader {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--accent);
+}
+
+/* -- Scan result card -- */
+.scan-result {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+.scan-result.success { border-color: var(--success); }
+.scan-result.error   { border-color: var(--danger); }
+.scan-result.warning { border-color: var(--warning); }
+
+/* -- Analytics chart grid -- */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .charts-grid { grid-template-columns: 1fr; }
+}
+
+/* -- Settings sections -- */
+.settings-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.settings-section-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+  display: flex; align-items: center; gap: 10px;
+}
+
+.settings-section-header h3 { font-size: 0.95rem; font-weight: 600; }
+
+.settings-section-body { padding: 20px; }
