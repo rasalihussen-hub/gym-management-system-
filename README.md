@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gym Management System – Adama, Ethiopia
 
 A complete, full-stack Gym Management System built with **HTML5, CSS3, Vanilla JavaScript, PHP (PDO), and MySQL** for XAMPP.
@@ -28,3 +29,7 @@ A complete, full-stack Gym Management System built with **HTML5, CSS3, Vanilla J
 - **Chart.js v4.4.0** (interactive dashboard & analytics charts)
 - **QRCode.js v1.0.0** (member QR code generation)
 - **html5-qrcode v2.3.8** (camera QR code scanning)
+=======
+# gym-management-system-
+A gym management website is a web-based system that helps gym owners run daily operations in one place. It handles member registration, subscription plans, payments, attendance tracking, trainer assignment and class scheduling. Members can view their plans, book sessions and pay online, while administrators monitor memberships and generate reports.
+>>>>>>> 7124e950dafc0e5e28b5075bc905fded21342071
